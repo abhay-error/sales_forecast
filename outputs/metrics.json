@@ -1,0 +1,37 @@
+{
+  "sales_definition": "Qty * Price * (1 - Discount / 100)",
+  "train_start": "2023-01-01",
+  "train_end": "2023-10-20",
+  "daily_observations": 293,
+  "selected_d": 0,
+  "selected_order": [
+    4,
+    0,
+    5
+  ],
+  "selected_aic": 7133.985967973125,
+  "selected_bic": 7174.240272346481,
+  "holdout_days": 30,
+  "holdout_selected_d": 0,
+  "holdout_selected_order": [
+    3,
+    0,
+    5
+  ],
+  "holdout_metrics": {
+    "observations": 30,
+    "mae": 57201.36559893393,
+    "rmse": 73790.75990210503,
+    "mape": 26.24303664866556,
+    "smape": 20.355557503838813
+  },
+  "external_test_rows_evaluated": 73,
+  "external_test_metrics": {
+    "observations": 73,
+    "mae": 47688.84098690321,
+    "rmse": 57675.320852311044,
+    "mape": 16.214138752770765,
+    "smape": 15.47209347001438
+  },
+  "forecast_days": 30
+}

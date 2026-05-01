@@ -1,0 +1,2 @@
+d,adf_statistic,p_value,stationary,used_lag,observations,critical_1pct,critical_5pct,critical_10pct,alpha
+0,-16.919960526255117,9.957468968077774e-30,True,0,292,-3.4529449243622383,-2.871489553425686,-2.572071437887033,0.05
